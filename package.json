@@ -1,0 +1,42 @@
+{
+  "name": "pi-handoff",
+  "version": "0.1.0",
+  "description": "Pi extension that summarizes the current conversation and hands it off to a new session.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "handoff",
+    "coding-agent"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-agent-core": "^0.80.3",
+    "@earendil-works/pi-ai": "^0.80.3",
+    "@earendil-works/pi-coding-agent": "^0.80.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.9"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "files": [
+    "src/index.ts",
+    "README.md",
+    "LICENSE"
+  ]
+}
